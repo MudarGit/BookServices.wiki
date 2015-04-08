@@ -1,5 +1,5 @@
-1. The data-bind attribute makes a one way data binding.
+1. The span attribute makes a one way data binding.
 
-2. list-unstyled creates a list of elements.
+2. <ul> creates a list of elements. <li> creates an element inside the array.
 
-3. 
+3. href is the URL that loads the data from the server. the books method.
